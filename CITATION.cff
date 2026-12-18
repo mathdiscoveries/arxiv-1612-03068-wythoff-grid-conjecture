@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite it as below."
+title: "Refutation of the General Grid Conjecture for the (a, a) Wythoff Game at a = 47 (arXiv:1612.03068)"
+type: software
+authors:
+  - family-names: Hughes
+    given-names: Tyler B.
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: Apache-2.0
+url: "https://mathdiscoveries.org/results/arxiv-1612-03068-wythoff-grid-conjecture"
+abstract: >-
+  Standalone Lean 4 (v4.35.0, standard library only, zero Mathlib dependency)
+  formalization refuting the General Grid Conjecture (Section 4, bullet 2) of
+  Shubham Aggarwal, Jared Geller, Shuvom Sadhuka, and Max Yu
+  (arXiv:1612.03068v2) at a = 47 (47^2 = 2209). Across 5 compared theorems,
+  Solution.lean and the library modules outside Challenge.lean prove the
+  refutation of the universal conjecture, existence of a duplicate-free list of
+  exactly 2207 ordered cold positions in [0, 2208]^2, exact characterization of
+  occupied columns and rows omitting 2187 and 2203, and the escaping cold pairs
+  (2187, 2209) and (2203, 2224), with zero sorry outside Challenge.lean
+  (Challenge.lean intentionally holds Palomar Comparator sorry placeholders),
+  zero native_decide, and standard axioms {propext, Classical.choice,
+  Quot.sound} only. Generated and checked by AI systems. No human mathematician
+  has yet refereed the proof.

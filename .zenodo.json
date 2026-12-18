@@ -1,0 +1,42 @@
+{
+  "title": "Refutation of the General Grid Conjecture for the (a, a) Wythoff Game at a = 47 (arXiv:1612.03068)",
+  "upload_type": "software",
+  "description": "Standalone Lean 4 (v4.35.0, standard library only, zero Mathlib dependency) formalization refuting the General Grid Conjecture (Section 4, bullet 2) of Shubham Aggarwal, Jared Geller, Shuvom Sadhuka, and Max Yu (arXiv:1612.03068v2) at a = 47 (47^2 = 2209). Across 5 compared theorems, the proved library modules outside Challenge.lean establish the refutation of the universal conjecture, existence of a duplicate-free list of exactly 2207 ordered cold positions in [0, 2208]^2, characterization of occupied columns and rows omitting 2187 and 2203, and the escaping cold pairs (2187, 2209) and (2203, 2224), using zero sorry in Solution.lean and the library modules (Challenge.lean intentionally holds Comparator sorry placeholders), zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1612-03068-wythoff-grid-conjecture",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "combinatorial game theory",
+    "Wythoff game",
+    "Grid Conjecture",
+    "counterexample",
+    "P-positions"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/arxiv-1612-03068-wythoff-grid-conjecture",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1612.03068v2",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1142/S0218348X21500614",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.disc.2007.12.089",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "definitions": [
+    {
+      "equations": [
+        {
+          "name": "Wythoff.Cold.eq_1",
+          "statement": "∀ (a x y : Nat), Wythoff.Cold a x y = ((∀ (u : Nat), u < x → ¬Wythoff.Cold a u y) ∧ (∀ (v : Nat), v < y → ¬Wythoff.Cold a x v) ∧ ∀ (d : Nat), 0 < d → a ∣ d → d ≤ x → d ≤ y → ¬Wythoff.Cold a (x - d) (y - d))"
+        }
+      ],
+      "kind": "def",
+      "name": "Wythoff.Cold",
+      "type": "Nat → Nat → Nat → Prop",
+      "value": "fun (a x y : Nat) => Wythoff.Cold._unary a ⟨x, y⟩"
+    },
+    {
+      "kind": "def",
+      "name": "Wythoff.GridConjecture",
+      "type": "Prop",
+      "value": "∀ (a : Nat),\n  0 < a → ∃ (l : List (Nat × Nat)), l.Nodup ∧ l.length = a * a ∧ ∀ (p : Nat × Nat), p ∈ l ↔ Wythoff.Inside a p"
+    },
+    {
+      "kind": "def",
+      "name": "Wythoff.Inside",
+      "type": "Nat → Nat × Nat → Prop",
+      "value": "fun (a : Nat) (p : Nat × Nat) => p.fst < a * a ∧ p.snd < a * a ∧ Wythoff.Cold a p.fst p.snd"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "Wythoff.Cold.eq_def",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "Wythoff.escape_pairs",
+      "statement": "Wythoff.Cold 47 2187 2209 ∧ Wythoff.Cold 47 2203 2224",
+      "statement_sha256": "350614990b216219ecb3b59cda7fef2ae6b924c82189642d56ef85d23edfb6bd"
+    },
+    {
+      "name": "Wythoff.grid_exact",
+      "statement": "∃ (l : List (Nat × Nat)), l.Nodup ∧ l.length = 2207 ∧ ∀ (p : Nat × Nat), p ∈ l ↔ Wythoff.Inside 47 p",
+      "statement_sha256": "ffbf8cb36281bd274e9d0213a4f1adc8bd6e4ee1d74c34b1f64aba407972fd3a"
+    },
+    {
+      "name": "Wythoff.grid_false",
+      "statement": "¬Wythoff.GridConjecture",
+      "statement_sha256": "7dc2985e0f94428602a8183b0d3fa103914cdf87f4cde7077bd0a7b00dd7b5d1"
+    },
+    {
+      "name": "Wythoff.occupied_columns",
+      "statement": "∀ (y : Nat), (∃ (x : Nat), Wythoff.Inside 47 (x, y)) ↔ y < 2209 ∧ y ≠ 2187 ∧ y ≠ 2203",
+      "statement_sha256": "e9de03801e12b999fa766c5930fcfd23c7fc3ded471fce148004bc17abcc237f"
+    },
+    {
+      "name": "Wythoff.occupied_rows",
+      "statement": "∀ (x : Nat), (∃ (y : Nat), Wythoff.Inside 47 (x, y)) ↔ x < 2209 ∧ x ≠ 2187 ∧ x ≠ 2203",
+      "statement_sha256": "748e72754dd4e8f4f33d1649abc1e5189e3519b166661be157382fcee1a6723d"
+    }
+  ]
+}

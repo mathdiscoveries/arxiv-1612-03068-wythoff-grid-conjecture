@@ -1,0 +1,16 @@
+name = "Wythoff"
+version = "0.1.0"
+defaultTargets = ["Wythoff", "Challenge", "Solution"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "Wythoff"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

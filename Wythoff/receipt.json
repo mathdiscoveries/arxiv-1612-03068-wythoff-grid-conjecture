@@ -1,0 +1,698 @@
+{
+  "status": "PASS",
+  "verify_file": "Wythoff/Verify.lean",
+  "print_axioms_statements": 19,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 51,
+      "kind": "nat_truncating_sub",
+      "declaration": "Wythoff.Cold",
+      "snippet": "(∀ d, 0 < d → a ∣ d → d ≤ x → d ≤ y → ¬ Cold a (x-d) (y-d))",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "nat_truncating_sub",
+      "declaration": "Wythoff.Cold.eq_def",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 5,
+    "exact_lean_claims": 5,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 5,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "Wythoff",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "Wythoff/Sanity.lean",
+  "source_files": 5,
+  "sources_sha256": "0406e79d8340144313f42783c93cf4cb0365b4e25a51c6b340c3b0c0b04765d7",
+  "per_file_sha256": {
+    "Wythoff.lean": "456eb9e205ba91f267572992f19a3758bc9abc4db69f2d3bf0c1bc77c7dca7fc",
+    "Wythoff/Defs.lean": "f8ad7b9f6ea7d40615685a491b1e1d0e270f516184ab64909ee09a1ca947fc80",
+    "Wythoff/Proof.lean": "edd9054b94fd963e062616e6054abb86215d94cfc08b5143a523afe3013b9612",
+    "Wythoff/Sanity.lean": "c84c206ade154b4982535d2c7354abbd8c4aa5a7c7f2b5d3583e9476e129dbd2",
+    "Wythoff/Verify.lean": "0e1e5b621eef903717adc8ceaddfc2b5d4c7f094b69268edde9f38ed0c20ac93"
+  },
+  "inputs_sha256": {
+    "Wythoff/Verify.lean": "0e1e5b621eef903717adc8ceaddfc2b5d4c7f094b69268edde9f38ed0c20ac93",
+    "Wythoff.lean": "456eb9e205ba91f267572992f19a3758bc9abc4db69f2d3bf0c1bc77c7dca7fc",
+    "Wythoff/Defs.lean": "f8ad7b9f6ea7d40615685a491b1e1d0e270f516184ab64909ee09a1ca947fc80",
+    "Wythoff/Proof.lean": "edd9054b94fd963e062616e6054abb86215d94cfc08b5143a523afe3013b9612",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "19c0bfb91aad16cce98e6a3d10d056c7af259f8a0aff33ed204577650958b4fe"
+  },
+  "per_file_code_signatures": {
+    "Wythoff.lean": {
+      "code_sha256": "3da348f390916d55f88c857fd640c76a919c29f4981bf1caf558756ba203397a",
+      "code_lines": 3,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Wythoff/Defs.lean": {
+      "code_sha256": "86312179e46d6eca11483e49e46ac0a02fe23a20a9ab172084e5de996750a845",
+      "code_lines": 16,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Wythoff/Proof.lean": {
+      "code_sha256": "e5225f7642956989bdb96ed9283bba34d2dc9823f6f1e29d83d80eb9158a2723",
+      "code_lines": 281,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          185,
+          false,
+          "decl_doc"
+        ],
+        [
+          194,
+          false,
+          "decl_doc"
+        ],
+        [
+          242,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Wythoff/Sanity.lean": {
+      "code_sha256": "bfcd6897d6198abf90c96f13a50fcfe4e82082f4c727a25a70a06cb2bac40e23",
+      "code_lines": 82,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Wythoff/Verify.lean": {
+      "code_sha256": "ea4ad9d521fe698a6871fd2b6626eb52a447c2cfe885d00562be71b92cd35401",
+      "code_lines": 21,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "19c0bfb91aad16cce98e6a3d10d056c7af259f8a0aff33ed204577650958b4fe",
+    "lakefile.toml": "28347d48f8b8f47df406d1caef8f55c5ffa230567afc6a12d33dd500fd5637ca"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "Wythoff.Sanity.not_cold_2_1_0",
+      "Wythoff.Sanity.not_inside_2_2_2",
+      "Wythoff.Sanity.not_cold_47_2187_0",
+      "Wythoff.Sanity.not_cold_1_1_1",
+      "Wythoff.Sanity.inside_47_0_0",
+      "Wythoff.Sanity.not_cold_2_0_1",
+      "Wythoff.Sanity.cold_2_1_1",
+      "Wythoff.Sanity.not_cold_2_2_2",
+      "Wythoff.Sanity.cold_47_0_0",
+      "Wythoff.Sanity.not_inside_47_row_2187",
+      "Wythoff.Sanity.occupied_axes_binder_inhabited",
+      "Wythoff.Sanity.inside_1_exact_card",
+      "Wythoff.Sanity.inside_2_0_0",
+      "Wythoff.Sanity.cold_1_0_0",
+      "Wythoff.Sanity.inside_2_1_1",
+      "Wythoff.Sanity.cold_47_escape_first",
+      "Wythoff.Sanity.not_grid_conjecture_check",
+      "Wythoff.Sanity.cold_2_0_0",
+      "Wythoff.Sanity.not_inside_47_escape"
+    ],
+    "nonvacuous_witnesses": 0,
+    "positive_tests": 9,
+    "negative_tests": 8,
+    "errors": []
+  },
+  "declarations_verified": 19,
+  "axioms_stdout_sha256": "4bd9da0536fb414d0eb4e952482e2c15d0d4b79ad1e024ee50792bf964894eac",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "Wythoff.rule": "∀ (x y : Nat),   Iff (Wythoff.Cold 47 x y)     (And (Not (Wythoff.Blocked x y)) (∀ (z : Nat), instLTNat.lt z y → Not (Wythoff.Cold 47 x z)))",
+      "Wythoff.first": "∀ (x y : Nat),   Iff (Wythoff.Cold 47 x y) (And (Not (Wythoff.Blocked x y)) (∀ (z : Nat), instLTNat.lt z y → Wythoff.Blocked x z))",
+      "Wythoff.diag_next": "∀ (x y : Nat),   Iff (Wythoff.Diag (instHAdd.hAdd x 47) y)     (And (instLENat.le 47 y) (Or (Wythoff.Diag x (instHSub.hSub y 47)) (Wythoff.Cold 47 x (instHSub.hSub y 47))))",
+      "Wythoff.carry": "∀ (b y : Nat),   Iff (And (Eq ((instHAdd.hAdd b 1).testBit y) Bool.true) (Eq (b.testBit y) Bool.false))     (And (Eq (b.testBit y) Bool.false) (∀ (z : Nat), instLTNat.lt z y → Eq (b.testBit z) Bool.true))",
+      "Wythoff.pick_spec": "∀ (b y : Nat),   Iff (Eq ((Wythoff.pick b).testBit y) Bool.true)     (And (Not (Eq (b.testBit y) Bool.true)) (∀ (z : Nat), instLTNat.lt z y → Eq (b.testBit z) Bool.true))",
+      "Wythoff.row_correct": "∀ {x : Nat} {s : Wythoff.State},   Wythoff.Correct x s → ∀ (y : Nat), Iff (Eq ((Wythoff.row s).testBit y) Bool.true) (Wythoff.Cold 47 x y)",
+      "Wythoff.valid": "∀ (x : Nat), Wythoff.Correct x (Wythoff.run x)",
+      "Wythoff.witness": "Eq (Wythoff.row (Wythoff.run 2187)) (instHPow.hPow 2 2209)",
+      "Wythoff.empty_row": "∀ (y : Nat), instLTNat.lt y (instHMul.hMul 47 47) → Not (Wythoff.Cold 47 2187 y)",
+      "Wythoff.bound": "∀ (l : List (Prod Nat Nat)),   l.Nodup → (∀ (p : Prod Nat Nat), List.instMembership.mem l p → Wythoff.Inside 47 p) → instLENat.le l.length 2208",
+      "Wythoff.grid_false": "Not Wythoff.GridConjecture",
+      "Wythoff.cold_swap": "∀ (a x y : Nat), Wythoff.Cold a x y → Wythoff.Cold a y x",
+      "Wythoff.board_mask": "Eq (instHMod.hMod (Wythoff.run 2209).cols (instHPow.hPow 2 2209))   (instHXorOfXorOp.hXor (instHSub.hSub (instHPow.hPow 2 2209) 1)     (instHOrOfOrOp.hOr (instHPow.hPow 2 2187) (instHPow.hPow 2 2203)))",
+      "Wythoff.second_witness": "Eq (Wythoff.row (Wythoff.run 2203)) (instHPow.hPow 2 2224)",
+      "Wythoff.escape_pairs": "And (Wythoff.Cold 47 2187 2209) (Wythoff.Cold 47 2203 2224)",
+      "Wythoff.occupied_columns": "∀ (y : Nat),   Iff (Exists fun x => Wythoff.Inside 47 { fst := x, snd := y })     (And (instLTNat.lt y 2209) (And (Ne y 2187) (Ne y 2203)))",
+      "Wythoff.occupied_rows": "∀ (x : Nat),   Iff (Exists fun y => Wythoff.Inside 47 { fst := x, snd := y })     (And (instLTNat.lt x 2209) (And (Ne x 2187) (Ne x 2203)))",
+      "Wythoff.same_column": "∀ {x z y : Nat}, Wythoff.Cold 47 x y → Wythoff.Cold 47 z y → Eq x z",
+      "Wythoff.grid_exact": "Exists fun l =>   And l.Nodup (And (Eq l.length 2207) (∀ (p : Prod Nat Nat), Iff (List.instMembership.mem l p) (Wythoff.Inside 47 p)))"
+    },
+    "verify_axiom_queries_count": 19,
+    "trusted_definition_surface": [
+      "Wythoff.Blocked (Wythoff.Proof)",
+      "Wythoff.Col (Wythoff.Proof)",
+      "Wythoff.Cold (Wythoff.Defs)",
+      "Wythoff.Cold._unary (Wythoff.Defs)",
+      "Wythoff.Cold._unary._proof_1 (Wythoff.Defs)",
+      "Wythoff.Cold._unary._proof_2 (Wythoff.Defs)",
+      "Wythoff.Cold._unary._proof_3 (Wythoff.Defs)",
+      "Wythoff.Correct (Wythoff.Proof)",
+      "Wythoff.Diag (Wythoff.Proof)",
+      "Wythoff.GridConjecture (Wythoff.Defs)",
+      "Wythoff.Inside (Wythoff.Defs)",
+      "Wythoff.State (Wythoff.Proof)",
+      "Wythoff.State.cols (Wythoff.Proof)",
+      "Wythoff.State.diag (Wythoff.Proof)",
+      "Wythoff.State.mk (Wythoff.Proof)",
+      "Wythoff.pick (Wythoff.Proof)",
+      "Wythoff.row (Wythoff.Proof)",
+      "Wythoff.run (Wythoff.Proof)",
+      "Wythoff.step (Wythoff.Proof)"
+    ],
+    "custom_definition_count": 19,
+    "spec_comparator_checked": 9,
+    "spec_comparator_theorems_checked": 5,
+    "spec_comparator_definitions_checked": 4,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "Wythoff.grid_false": "¬Wythoff.GridConjecture",
+      "Wythoff.grid_exact": "∃ (l : List (Nat × Nat)), l.Nodup ∧ l.length = 2207 ∧ ∀ (p : Nat × Nat), p ∈ l ↔ Wythoff.Inside 47 p",
+      "Wythoff.occupied_columns": "∀ (y : Nat), (∃ (x : Nat), Wythoff.Inside 47 (x, y)) ↔ y < 2209 ∧ y ≠ 2187 ∧ y ≠ 2203",
+      "Wythoff.occupied_rows": "∀ (x : Nat), (∃ (y : Nat), Wythoff.Inside 47 (x, y)) ↔ x < 2209 ∧ x ≠ 2187 ∧ x ≠ 2203",
+      "Wythoff.escape_pairs": "Wythoff.Cold 47 2187 2209 ∧ Wythoff.Cold 47 2203 2224"
+    },
+    "statement_sha256": {
+      "Wythoff.grid_false": "7dc2985e0f94428602a8183b0d3fa103914cdf87f4cde7077bd0a7b00dd7b5d1",
+      "Wythoff.grid_exact": "ffbf8cb36281bd274e9d0213a4f1adc8bd6e4ee1d74c34b1f64aba407972fd3a",
+      "Wythoff.occupied_columns": "e9de03801e12b999fa766c5930fcfd23c7fc3ded471fce148004bc17abcc237f",
+      "Wythoff.occupied_rows": "748e72754dd4e8f4f33d1649abc1e5189e3519b166661be157382fcee1a6723d",
+      "Wythoff.escape_pairs": "350614990b216219ecb3b59cda7fef2ae6b924c82189642d56ef85d23edfb6bd"
+    },
+    "binders": {
+      "Wythoff.grid_false": 0,
+      "Wythoff.grid_exact": 0,
+      "Wythoff.occupied_columns": 1,
+      "Wythoff.occupied_rows": 1,
+      "Wythoff.escape_pairs": 0
+    },
+    "witness_coverage": {
+      "Wythoff.grid_false": "inapplicable",
+      "Wythoff.grid_exact": "inapplicable",
+      "Wythoff.occupied_columns": "inapplicable",
+      "Wythoff.occupied_rows": "inapplicable",
+      "Wythoff.escape_pairs": "inapplicable"
+    },
+    "nonvacuity": {
+      "Wythoff.grid_false": "True",
+      "Wythoff.grid_exact": "True",
+      "Wythoff.occupied_columns": "∃ (y : Nat), True",
+      "Wythoff.occupied_rows": "∃ (x : Nat), True",
+      "Wythoff.escape_pairs": "True"
+    },
+    "witnesses": {
+      "Wythoff.escape_pairs": [],
+      "Wythoff.grid_exact": [],
+      "Wythoff.grid_false": [],
+      "Wythoff.occupied_columns": [],
+      "Wythoff.occupied_rows": []
+    },
+    "surface": [
+      "Wythoff.GridConjecture",
+      "Wythoff.Inside",
+      "Wythoff.Cold"
+    ],
+    "domain_model_surface": [
+      "Wythoff.GridConjecture",
+      "Wythoff.Inside",
+      "Wythoff.Cold"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "Wythoff.Cold.eq_def",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Wythoff.Cold"
+        ],
+        "name": "Wythoff.Sanity.not_cold_2_1_0",
+        "statement": "¬Wythoff.Cold 2 1 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Wythoff.Inside"
+        ],
+        "name": "Wythoff.Sanity.not_inside_2_2_2",
+        "statement": "¬Wythoff.Inside 2 (2, 2)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Wythoff.Cold"
+        ],
+        "name": "Wythoff.Sanity.not_cold_47_2187_0",
+        "statement": "¬Wythoff.Cold 47 2187 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Wythoff.Cold"
+        ],
+        "name": "Wythoff.Sanity.not_cold_1_1_1",
+        "statement": "¬Wythoff.Cold 1 1 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Wythoff.Inside"
+        ],
+        "name": "Wythoff.Sanity.inside_47_0_0",
+        "statement": "Wythoff.Inside 47 (0, 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Wythoff.Cold"
+        ],
+        "name": "Wythoff.Sanity.not_cold_2_0_1",
+        "statement": "¬Wythoff.Cold 2 0 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Wythoff.Cold"
+        ],
+        "name": "Wythoff.Sanity.cold_2_1_1",
+        "statement": "Wythoff.Cold 2 1 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Wythoff.Cold"
+        ],
+        "name": "Wythoff.Sanity.not_cold_2_2_2",
+        "statement": "¬Wythoff.Cold 2 2 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Wythoff.Cold"
+        ],
+        "name": "Wythoff.Sanity.cold_47_0_0",
+        "statement": "Wythoff.Cold 47 0 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Wythoff.Inside"
+        ],
+        "name": "Wythoff.Sanity.not_inside_47_row_2187",
+        "statement": "∀ (y : Nat), ¬Wythoff.Inside 47 (2187, y)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "Wythoff.Sanity.occupied_axes_binder_inhabited",
+        "statement": "∃ (x : Nat), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Wythoff.Inside"
+        ],
+        "name": "Wythoff.Sanity.inside_1_exact_card",
+        "statement": "∃ (l : List (Nat × Nat)), l.Nodup ∧ l.length = 1 * 1 ∧ ∀ (p : Nat × Nat), p ∈ l ↔ Wythoff.Inside 1 p"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Wythoff.Inside"
+        ],
+        "name": "Wythoff.Sanity.inside_2_0_0",
+        "statement": "Wythoff.Inside 2 (0, 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Wythoff.Cold"
+        ],
+        "name": "Wythoff.Sanity.cold_1_0_0",
+        "statement": "Wythoff.Cold 1 0 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Wythoff.Inside"
+        ],
+        "name": "Wythoff.Sanity.inside_2_1_1",
+        "statement": "Wythoff.Inside 2 (1, 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Wythoff.Cold"
+        ],
+        "name": "Wythoff.Sanity.cold_47_escape_first",
+        "statement": "Wythoff.Cold 47 2187 2209"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Wythoff.GridConjecture"
+        ],
+        "name": "Wythoff.Sanity.not_grid_conjecture_check",
+        "statement": "¬Wythoff.GridConjecture"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Wythoff.Cold"
+        ],
+        "name": "Wythoff.Sanity.cold_2_0_0",
+        "statement": "Wythoff.Cold 2 0 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Wythoff.Inside"
+        ],
+        "name": "Wythoff.Sanity.not_inside_47_escape",
+        "statement": "¬Wythoff.Inside 47 (2187, 2209)"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "Wythoff.Sanity.cold_1_0_0",
+        "Wythoff.Sanity.cold_2_0_0",
+        "Wythoff.Sanity.cold_2_1_1",
+        "Wythoff.Sanity.cold_47_0_0",
+        "Wythoff.Sanity.cold_47_escape_first",
+        "Wythoff.Sanity.inside_1_exact_card",
+        "Wythoff.Sanity.inside_2_0_0",
+        "Wythoff.Sanity.inside_2_1_1",
+        "Wythoff.Sanity.inside_47_0_0"
+      ],
+      "negative": [
+        "Wythoff.Sanity.not_cold_1_1_1",
+        "Wythoff.Sanity.not_cold_2_0_1",
+        "Wythoff.Sanity.not_cold_2_1_0",
+        "Wythoff.Sanity.not_cold_2_2_2",
+        "Wythoff.Sanity.not_cold_47_2187_0",
+        "Wythoff.Sanity.not_inside_2_2_2",
+        "Wythoff.Sanity.not_inside_47_escape",
+        "Wythoff.Sanity.not_inside_47_row_2187"
+      ]
+    }
+  }
+}

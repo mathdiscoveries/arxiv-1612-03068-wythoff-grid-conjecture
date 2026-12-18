@@ -1,0 +1,38 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "files": [
+    {
+      "path": "README.md",
+      "source_sha256": "72231d2a03ce146b168b7d9dff5c3c823fb2859cba8b0b0eba7475a3820d4599",
+      "source_lines": 57,
+      "reader_sha256": "c6b64e8a56630bbecd81cbe8c9566c3f342a6813b9b1ef5a03b673d9d53554ed",
+      "reader_lines": 59,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "Wythoff/fidelity.json",
+      "source_sha256": "a5c75e8f88b69f6ce43433c42eef08dd7d35b0e3feacbf80f25021985ce24444",
+      "source_lines": 189,
+      "reader_sha256": "718c109c16a5ae9fe2e5072fafff24c5b8a6caf810fc657070315994cecea0bd",
+      "reader_lines": 127,
+      "summary": "standalone reader metadata export; reader prose normalized"
+    },
+    {
+      "path": "Wythoff/receipt.json",
+      "source_sha256": "0ae5c54d263567c3c7795f1e745b09870624d7425ea59712ea4228fc4cc666f0",
+      "source_lines": 809,
+      "reader_sha256": "bb53a2c4f27a9e4b55c3fe378b9be53cd7a994c7f211a1351cfec8787365e2b4",
+      "reader_lines": 698,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "ee6af451d3a2c077329b787e742ac0f51ef3f6c2e38afffd1212d7e4b07c548a",
+      "source_lines": 102,
+      "reader_sha256": "9cc4af4989281377072c63f9f0323477f1e5d96737b7c54c5b7cf09ea8424733",
+      "reader_lines": 102,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

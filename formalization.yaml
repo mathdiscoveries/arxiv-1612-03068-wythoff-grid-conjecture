@@ -1,0 +1,102 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Refutation of the General Grid Conjecture for the (a, a) Wythoff Game at a = 47 (arXiv:1612.03068)"
+  description: "In the (a, a) Wythoff game (Aggarwal, Geller, Sadhuka, and Yu, arXiv:1612.03068v2, Definition 3.1), normal-play moves on ordered pairs (x, y) in N^2 reduce one heap by any positive integer or both heaps by a positive multiple of a; a pair is cold (a P-position) if and only if every legal move leads to a non-cold pair. The General Grid Conjecture (Section 4, bullet 2) asks whether every positive integer a yields exactly a^2 ordered cold pairs in {0, ..., a^2 - 1}^2. This Lean 4 (v4.35.0, standard library only) formalization refutes the conjecture at a = 47 (47^2 = 2209) across 5 compared theorems: the refutation, existence of a duplicate-free list of 2207 cold pairs in [0, 2208]^2, occupied columns and rows omitting 2187 and 2203, and escaping cold pairs (2187, 2209) and (2203, 2224). Proved library modules use zero sorry, zero native_decide, and standard axioms only (specification stubs intentionally hold sorry). Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1612-03068-wythoff-grid-conjecture"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO", "cs.GT"]
+  msc2020: ["91A46", "05A15"]
+
+sources:
+  - title: "Refutation of the General Grid Conjecture for the (a, a) Wythoff Game at a = 47"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/arxiv-1612-03068-wythoff-grid-conjecture"
+    type: original-proof
+    location: "https://mathdiscoveries.org/results/arxiv-1612-03068-wythoff-grid-conjecture"
+    relationship: other
+    author_endorsement: participated
+    note: "Archive record for this standalone Lean 4 (v4.35.0, import Std only, zero Mathlib dependency) formalization refuting the General Grid Conjecture of arXiv:1612.03068v2 at a = 47 across 5 compared theorems, with standard axioms only, zero sorry in Solution.lean and the library modules outside Challenge.lean, and zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Generalized Algorithm for Wythoff's Game with Basis Vector (2^b, 2^b)"
+    authors:
+      - "Shubham Aggarwal"
+      - "Jared Geller"
+      - "Shuvom Sadhuka"
+      - "Max Yu"
+    id: "https://arxiv.org/abs/1612.03068v2"
+    type: paper
+    location: "https://arxiv.org/abs/1612.03068v2"
+    relationship: background
+    author_endorsement: n/a
+    note: "Primary source arXiv:1612.03068v2 (submitted 2016-12-09, revised 2017-02-15; Zbl arXiv:1612.03068; source TeX and PDF read directly): Definition 3.1 defines the (a, a) Wythoff game, Section 3.2 treats power-of-two parameters a = 2^b (unaffected by this refutation), and Section 4 bullet 2 poses the open Grid Conjecture refuted here at a = 47."
+  - title: "Self-similarity of P-positions of (2n+1)-dimensional Wythoff's game"
+    authors:
+      - "Yanxi Li"
+      - "Wen Wu"
+    id: "https://doi.org/10.1142/S0218348X21500614"
+    type: paper
+    location: "https://arxiv.org/abs/2008.03503v2"
+    relationship: background
+    author_endorsement: n/a
+    note: "Fractals 29(3):2150061 (2021), arXiv:2008.03503v2 (source TeX read directly): settles Section 4 bullet 1 of arXiv:1612.03068v2 (the 3D Sierpinski Sponge Conjecture) and does not study or resolve bullet 2 (the Grid Conjecture)."
+  - title: "Geometrical extensions of Wythoff's game"
+    authors:
+      - "Eric Duchene"
+      - "Sylvain Gravier"
+    id: "https://doi.org/10.1016/j.disc.2007.12.089"
+    type: paper
+    location: "https://doi.org/10.1016/j.disc.2007.12.089"
+    relationship: background
+    author_endorsement: n/a
+    note: "Discrete Mathematics 309(11):3595-3608 (2009), doi:10.1016/j.disc.2007.12.089 (cited indirectly via arXiv:1612.03068v2; full text unread): background geometrical extensions of Wythoff's game cited for the (a, a) Wythoff variant."
+
+related_formalizations: []
+
+status:
+  scope: "Refutes the General Grid Conjecture (arXiv:1612.03068v2, Section 4, bullet 2) at a = 47 in standalone pure-kernel Lean 4 (v4.35.0, import Std only, zero Mathlib dependency): 5 of 5 compared theorems (Wythoff.grid_false, Wythoff.grid_exact, Wythoff.occupied_columns, Wythoff.occupied_rows, Wythoff.escape_pairs) in Challenge.lean / Solution.lean / comparator.json, plus 19 explicitly listed public theorems audited via #print axioms in Wythoff/Verify.lean. Zero sorry in Solution.lean and the library modules outside Challenge.lean (Challenge.lean intentionally holds Palomar Comparator sorry placeholders), zero native_decide, and standard axioms [propext, Classical.choice, Quot.sound] only. Minimality across a = 1..46, additional counterexamples (a = 81, 89, 91), and the Section 3.2 power-of-two algorithm lie outside the formalized Lean claims."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      framework: "AI systems operated by the author"
+      models: []
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud VM"
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "The formalized theorems treat the parameter a = 47 (47^2 = 2209), which suffices to refute the universal Grid Conjecture (for all a > 0). Wythoff.grid_exact is existential over a duplicate-free list of length 2207, while Wythoff.occupied_columns, Wythoff.occupied_rows, and Wythoff.escape_pairs state the missing axes (2187, 2203) and escaping pairs ((2187, 2209), (2203, 2224)) directly. Minimality across a = 1..46, additional counterexamples, and the power-of-two algorithm of Section 3.2 are outside the formalized Lean claims. All 5 of 5 compared theorems (5 of 5 main results, 5 of 5 abstract claims) and all 3 of 3 specification definitions are exact in Lean 4 with zero external hypotheses and zero unformalized ledger claims (Wythoff/fidelity.json)."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Mechanically checked in the Lean 4.35.0 kernel via lake build on Solution.lean and the Wythoff library modules, Wythoff/Verify.lean (19 explicitly listed public theorems, zero sorry outside Challenge.lean, zero native_decide, standard axioms only), and Wythoff/Sanity.lean (1 binder-inhabitation check, 9 affirmative tests, 8 negative tests, and 1 conjecture negation check). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment recorded in Wythoff/fidelity.json maps all 5 of 5 formal Lean theorem statements and all 3 of 3 specification definitions against their informal mathematical statements, together with both footgun signoffs (0 blocking reds). No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "Wythoff"
+  theorems:
+    - name: "grid_false"
+      informal: "Refutation of the General Grid Conjecture (arXiv:1612.03068v2, Section 4, bullet 2): there does not exist for every positive integer a a duplicate-free list of length a^2 enumerating all ordered cold positions of the (a, a) Wythoff game in [0, a^2)^2 (witnessed at a = 47)."
+    - name: "grid_exact"
+      informal: "Exact count at a = 47: existence of a duplicate-free list of length 2207 (= 47^2 - 2) whose elements are precisely the ordered cold positions of the (47, 47) Wythoff game inside [0, 47^2)^2."
+    - name: "occupied_columns"
+      informal: "Exact column characterization at a = 47: a column y contains a cold position of the (47, 47) Wythoff game inside [0, 2209)^2 if and only if y < 2209, y != 2187, and y != 2203."
+    - name: "occupied_rows"
+      informal: "Exact row characterization at a = 47: a row x contains a cold position of the (47, 47) Wythoff game inside [0, 2209)^2 if and only if x < 2209, x != 2187, and x != 2203."
+    - name: "escape_pairs"
+      informal: "Escaping cold positions at a = 47 on the unrestricted board N^2: both (2187, 2209) and (2203, 2224) are cold positions of the (47, 47) Wythoff game."

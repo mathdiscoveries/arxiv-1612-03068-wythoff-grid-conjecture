@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Wythoff.grid_false",
+    "Wythoff.grid_exact",
+    "Wythoff.occupied_columns",
+    "Wythoff.occupied_rows",
+    "Wythoff.escape_pairs"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": false
+}

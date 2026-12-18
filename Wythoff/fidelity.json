@@ -1,0 +1,127 @@
+{
+  "schema_version": 2,
+  "target": "Wythoff",
+  "spec_module": "Challenge",
+  "spec_sha256": "374de38ace80789c6363f254c05c9af05cff58a5d7b6d44dc93c76e5636d338b",
+  "sources_sha256": "0406e79d8340144313f42783c93cf4cb0365b4e25a51c6b340c3b0c0b04765d7",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "discipline": "econ-finance",
+  "open_problems": [],
+  "external_hypotheses": [],
+  "scope": {
+    "claims_total": 5,
+    "claims_exact_in_lean": 5,
+    "summary": "All 5 of 5 compared theorems (5 of 5 main claims, 5 of 5 abstract claims) in Challenge.lean faithfully formalize the refutation of the General Grid Conjecture (arXiv:1612.03068v2, Section 4, bullet 2) at a = 47 (47^2 = 2209), the exact in-grid cold-position cardinality 2207 = 47^2 - 2, the exact occupied columns and rows omitting 2187 and 2203, and the two escaping cold positions (2187, 2209) and (2203, 2224) on N^2. All 3 specification definitions (Wythoff.Cold, Wythoff.Inside, Wythoff.GridConjecture) match Definition 3.1 and Section 4, bullet 2 of arXiv:1612.03068v2 without unstated restrictions, both truncating Nat subtraction occurrences are guarded by d <= x and d <= y, and no external hypotheses remain. Minimality over a = 1..46, additional counterexamples (a = 81, 89, 91), and the Section 3.2 cyclic algorithm for a = 2^b lie outside the formalized Lean claims."
+  },
+  "claims": [
+    {
+      "claim_id": "C01",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "The General Grid Conjecture is false ($\\neg \\mathrm{GridConjecture}$)",
+      "lean_theorem": "Wythoff.grid_false",
+      "lean_statement_sha256": "7dc2985e0f94428602a8183b0d3fa103914cdf87f4cde7077bd0a7b00dd7b5d1",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "C02",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "Exact count at a = 47: existence of a duplicate-free list of length 2207 (= 47^2 - 2) whose elements are precisely the ordered cold positions of the (47, 47) Wythoff game inside [0, 47^2)^2.",
+      "lean_theorem": "Wythoff.grid_exact",
+      "lean_statement_sha256": "ffbf8cb36281bd274e9d0213a4f1adc8bd6e4ee1d74c34b1f64aba407972fd3a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "C03",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "Exact column characterization at a = 47: a column y contains a cold position of the (47, 47) Wythoff game inside [0, 2209)^2 if and only if y < 2209, y != 2187, and y != 2203.",
+      "lean_theorem": "Wythoff.occupied_columns",
+      "lean_statement_sha256": "e9de03801e12b999fa766c5930fcfd23c7fc3ded471fce148004bc17abcc237f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "C04",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "Exact row characterization at a = 47: a row x contains a cold position of the (47, 47) Wythoff game inside [0, 2209)^2 if and only if x < 2209, x != 2187, and x != 2203.",
+      "lean_theorem": "Wythoff.occupied_rows",
+      "lean_statement_sha256": "748e72754dd4e8f4f33d1649abc1e5189e3519b166661be157382fcee1a6723d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "C05",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "Escaping cold positions at a = 47 on the unrestricted board N^2: both (2187, 2209) and (2203, 2224) are cold positions of the (47, 47) Wythoff game.",
+      "lean_theorem": "Wythoff.escape_pairs",
+      "lean_statement_sha256": "350614990b216219ecb3b59cda7fef2ae6b924c82189642d56ef85d23edfb6bd",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "Wythoff.Cold",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "blocking": false,
+      "justification": "Safe: on Challenge.lean line 51, both Nat subtractions x - d and y - d in the third conjunct of Wythoff.Cold are explicitly guarded in the same implication chain by d ≤ x and d ≤ y (alongside 0 < d and a ∣ d). Under d ≤ x and d ≤ y, Lean Nat subtraction equals exact integer subtraction on N with (x - d) + d = x and (y - d) + d = y, and can never truncate to 0 from underflow; when d = x or d = y the result 0 is exact, and when d > x, d > y, x = 0, or y = 0 the guards fail so the implication holds vacuously."
+    },
+    {
+      "declaration": "Wythoff.Cold.eq_def",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "blocking": false,
+      "justification": "Safe: the kernel equational definition Wythoff.Cold.eq_def (unfolded by Wythoff.Cold.eq_1) applies HSub.hSub at Nat exclusively to x - d and y - d under the explicit hypotheses 0 < d, a ∣ d, d ≤ x, and d ≤ y. Because d ≤ x and d ≤ y hold on every reachable branch, neither subtraction can underflow or clamp to 0, preserving exact natural-number difference and strict termination descent (x - d) + (y - d) < x + y."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "Wythoff.Cold",
+      "discipline": "econ-finance",
+      "canonical_reference": "arXiv:1612.03068v2, Definition 3.1 (normal-play impartial (a, a) Wythoff game cold / P-positions on N^2); the informal claim ledger, Definition 1",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Exact domain model of Definition 3.1 on ordered heap pairs (x, y) in N^2 (zero allowed). Well-founded recursion by x + y defines Cold a x y iff every legal single-heap reduction (u < x or v < y) and every legal positive-multiple-of-a diagonal reduction (0 < d, a ∣ d, d ≤ x, d ≤ y) leads to a non-cold position. For every positive integer a >= 1, 0 < d ∧ a ∣ d matches positive multiples k * a (k >= 1) exactly, and (0, 0) is vacuously cold under normal play. Leaving a : Nat unguarded in Cold is total-function convention rather than a restriction: at a = 0, 0 ∣ d forces d = 0 contradicting 0 < d, making diagonal moves empty so Cold 0 x y ↔ x = y, while GridConjecture guards 0 < a and all concrete theorems evaluate at a = 47. Checked on a = 0, 1, 2, 47 and corroborated by Wythoff.Sanity."
+    },
+    {
+      "decl": "Wythoff.GridConjecture",
+      "discipline": "econ-finance",
+      "canonical_reference": "arXiv:1612.03068v2, Section 4, bullet 2 (General Grid Conjecture for the (a, a) Wythoff game); the informal claim ledger, Definition 3",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Exact domain model of the General Grid Conjecture: universally quantifies over a : Nat with explicit strict positivity guard 0 < a (excluding a = 0, where the body would still hold via l = []) and asserts existence of l : List (Nat × Nat) satisfying l.Nodup, l.length = a * a, and ∀ p, p ∈ l ↔ Inside a p. Because Inside a p restricts coordinates to {0, ..., a^2 - 1}^2, existence of a duplicate-free list of length a^2 with exact membership is mathematically equivalent to the set of ordered cold positions in {0, ..., a^2 - 1}^2 having exact cardinality a^2, with zero Mathlib dependency. Satisfiability of the conjecture body at a = 1 (l = [(0, 0)]) and a = 2 (l = [(0, 0), (1, 1), (3, 2), (2, 3)]) confirms the statement is neither vacuous nor trivially broken."
+    },
+    {
+      "decl": "Wythoff.Inside",
+      "discipline": "econ-finance",
+      "canonical_reference": "arXiv:1612.03068v2, Section 4, bullet 2 (ordered cold positions in the half-open square {0, ..., a^2 - 1}^2); the informal claim ledger, Definition 2",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Exact domain model of in-grid cold positions: Inside a p holds iff p.1 < a * a ∧ p.2 < a * a ∧ Cold a p.1 p.2 for ordered pairs p : Nat × Nat. Both coordinate bounds are strict (<, not <=), matching the a^2 × a^2 square {0, ..., a^2 - 1}^2 exactly for every positive a (in particular excluding boundary coordinates equal to 47 * 47 = 2209, as checked by Wythoff.Sanity.not_inside_47_escape). At the unguarded edge case a = 0, a * a = 0 makes p.1 < 0 false so Inside 0 p is identically false."
+    }
+  ]
+}
