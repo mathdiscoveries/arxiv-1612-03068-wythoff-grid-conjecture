@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0000-0001-6221-9014"
 license: Apache-2.0
 url: "https://mathdiscoveries.org/results/arxiv-1612-03068-wythoff-grid-conjecture"
+repository-code: "https://github.com/mathdiscoveries/arxiv-1612-03068-wythoff-grid-conjecture"
 abstract: >-
   Standalone Lean 4 (v4.35.0, standard library only, zero Mathlib dependency)
   formalization refuting the General Grid Conjecture (Section 4, bullet 2) of
