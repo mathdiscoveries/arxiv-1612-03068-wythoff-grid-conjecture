@@ -18,12 +18,12 @@ sources:
   - title: "Refutation of the General Grid Conjecture for the (a, a) Wythoff Game at a = 47"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/arxiv-1612-03068-wythoff-grid-conjecture"
+    id: "https://doi.org/10.5281/zenodo.25366054"
     type: original-proof
-    location: "https://mathdiscoveries.org/results/arxiv-1612-03068-wythoff-grid-conjecture"
+    location: "https://doi.org/10.5281/zenodo.25366054"
     relationship: other
     author_endorsement: participated
-    note: "Archive record for this standalone Lean 4 (v4.35.0, import Std only, zero Mathlib dependency) formalization refuting the General Grid Conjecture of arXiv:1612.03068v2 at a = 47 across 5 compared theorems, with standard axioms only, zero sorry in Solution.lean and the library modules outside Challenge.lean, and zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Archive record for this standalone Lean 4 (v4.35.0, import Std only, zero Mathlib dependency) formalization refuting the General Grid Conjecture of arXiv:1612.03068v2 at a = 47 across 5 compared theorems, with standard axioms only, zero sorry in Solution.lean and the library modules outside Challenge.lean, and zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1612-03068-wythoff-grid-conjecture."
   - title: "Generalized Algorithm for Wythoff's Game with Basis Vector (2^b, 2^b)"
     authors:
       - "Shubham Aggarwal"
