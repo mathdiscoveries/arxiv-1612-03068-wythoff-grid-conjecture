@@ -1,0 +1,777 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "cross_alg_a1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cross_alg_a2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cross_alg_a3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cross_alg_a4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cross_alg_a5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cross_alg_a6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cross_alg_a7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cross_alg_a8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table1_a2_match",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table2_a4_match",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "scan_fails_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pow2_all_zero",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "a47_bitset_matches_involution",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_board_mask_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_witness_2187",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_second_witness_2203",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "a47_symmetric_twins",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "a47_exact_counts",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "a47_offdiag_pairs",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "a47_escapes_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "a47_mod_fixed_check",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "a47_full_box_axioms",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "a47_obstruction_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "a47_obstruction_twin",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unocc_counts_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "max_diff_47_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "miss_gap_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "a297_deficit4_exact",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "a_d4",
+      "note": "input_param: explicit parameter verified for deficit D_a = 4",
+      "raw": "297"
+    },
+    {
+      "key": "dp_cross_max",
+      "note": "input_param: maximum a cross-checked against raw 2D DP",
+      "raw": "8"
+    },
+    {
+      "key": "scan_max",
+      "note": "input_param: upper limit of exact Python scan",
+      "raw": "100"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "a_d4": {
+      "auxiliary": false,
+      "key": "a_d4",
+      "note": "input_param: explicit parameter verified for deficit D_a = 4",
+      "ratio": null,
+      "raw": "297",
+      "tex": "297",
+      "word": "two hundred ninety-seven"
+    },
+    "a_min": {
+      "auxiliary": false,
+      "key": "a_min",
+      "note": "Smallest counterexample parameter derived from scan",
+      "ratio": null,
+      "raw": "47",
+      "tex": "47",
+      "word": "forty-seven"
+    },
+    "audit_side": {
+      "auxiliary": false,
+      "key": "audit_side",
+      "note": "Side length of full Independence/Absorbency audit grid",
+      "ratio": null,
+      "raw": "2225",
+      "tex": "2225",
+      "word": "two thousand two hundred twenty-five"
+    },
+    "audit_states": {
+      "auxiliary": false,
+      "key": "audit_states",
+      "note": "Total states audit_side^2 checked for axioms",
+      "ratio": null,
+      "raw": "4950625",
+      "tex": "4{,}950{,}625",
+      "word": null
+    },
+    "box_count": {
+      "auxiliary": false,
+      "key": "box_count",
+      "note": "Exact ordered P-position count in [0, box_max]^2",
+      "ratio": null,
+      "raw": "2207",
+      "tex": "2207",
+      "word": "two thousand two hundred seven"
+    },
+    "box_deficit": {
+      "auxiliary": false,
+      "key": "box_deficit",
+      "note": "Exact grid deficit box_n - box_count",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "box_max": {
+      "auxiliary": false,
+      "key": "box_max",
+      "note": "Maximum in-box coordinate a_min^2 - 1",
+      "ratio": null,
+      "raw": "2208",
+      "tex": "2208",
+      "word": "two thousand two hundred eight"
+    },
+    "box_n": {
+      "auxiliary": false,
+      "key": "box_n",
+      "note": "Square grid cardinality a_min^2 derived from scan",
+      "ratio": null,
+      "raw": "2209",
+      "tex": "2209",
+      "word": "two thousand two hundred nine"
+    },
+    "d4_box_n": {
+      "auxiliary": false,
+      "key": "d4_box_n",
+      "note": "Grid size a^2 for deficit-4 witness",
+      "ratio": null,
+      "raw": "88209",
+      "tex": "88{,}209",
+      "word": "eighty-eight thousand two hundred nine"
+    },
+    "d4_deficit": {
+      "auxiliary": false,
+      "key": "d4_deficit",
+      "note": "Exact grid deficit at deficit-4 witness",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "d4_e1x": {
+      "auxiliary": false,
+      "key": "d4_e1x",
+      "note": "Deficit-4 witness escape #1 row",
+      "ratio": null,
+      "raw": "88064",
+      "tex": "88{,}064",
+      "word": "eighty-eight thousand sixty-four"
+    },
+    "d4_e1y": {
+      "auxiliary": false,
+      "key": "d4_e1y",
+      "note": "Deficit-4 witness escape #1 col",
+      "ratio": null,
+      "raw": "88209",
+      "tex": "88{,}209",
+      "word": "eighty-eight thousand two hundred nine"
+    },
+    "d4_e2x": {
+      "auxiliary": false,
+      "key": "d4_e2x",
+      "note": "Deficit-4 witness escape #2 row",
+      "ratio": null,
+      "raw": "88065",
+      "tex": "88{,}065",
+      "word": "eighty-eight thousand sixty-five"
+    },
+    "d4_e2y": {
+      "auxiliary": false,
+      "key": "d4_e2y",
+      "note": "Deficit-4 witness escape #2 col",
+      "ratio": null,
+      "raw": "88210",
+      "tex": "88{,}210",
+      "word": "eighty-eight thousand two hundred ten"
+    },
+    "d4_e3x": {
+      "auxiliary": false,
+      "key": "d4_e3x",
+      "note": "Deficit-4 witness escape #3 row",
+      "ratio": null,
+      "raw": "88096",
+      "tex": "88{,}096",
+      "word": "eighty-eight thousand ninety-six"
+    },
+    "d4_e3y": {
+      "auxiliary": false,
+      "key": "d4_e3y",
+      "note": "Deficit-4 witness escape #3 col",
+      "ratio": null,
+      "raw": "88238",
+      "tex": "88{,}238",
+      "word": "eighty-eight thousand two hundred thirty-eight"
+    },
+    "d4_e4x": {
+      "auxiliary": false,
+      "key": "d4_e4x",
+      "note": "Deficit-4 witness escape #4 row",
+      "ratio": null,
+      "raw": "88110",
+      "tex": "88{,}110",
+      "word": "eighty-eight thousand one hundred ten"
+    },
+    "d4_e4y": {
+      "auxiliary": false,
+      "key": "d4_e4y",
+      "note": "Deficit-4 witness escape #4 col",
+      "ratio": null,
+      "raw": "88254",
+      "tex": "88{,}254",
+      "word": "eighty-eight thousand two hundred fifty-four"
+    },
+    "d4_in_box": {
+      "auxiliary": false,
+      "key": "d4_in_box",
+      "note": "Exact in-box ordered P-position count for deficit-4 witness",
+      "ratio": null,
+      "raw": "88205",
+      "tex": "88{,}205",
+      "word": "eighty-eight thousand two hundred five"
+    },
+    "dp_cross_max": {
+      "auxiliary": false,
+      "key": "dp_cross_max",
+      "note": "input_param: maximum a cross-checked against raw 2D DP",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "esc1_diff": {
+      "auxiliary": false,
+      "key": "esc1_diff",
+      "note": "Offset esc1_y - miss_r1",
+      "ratio": null,
+      "raw": "22",
+      "tex": "22",
+      "word": "twenty-two"
+    },
+    "esc1_y": {
+      "auxiliary": false,
+      "key": "esc1_y",
+      "note": "Escaping partner of first omitted row",
+      "ratio": null,
+      "raw": "2209",
+      "tex": "2209",
+      "word": "two thousand two hundred nine"
+    },
+    "esc2_diff": {
+      "auxiliary": false,
+      "key": "esc2_diff",
+      "note": "Offset esc2_y - miss_r2",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "esc2_y": {
+      "auxiliary": false,
+      "key": "esc2_y",
+      "note": "Escaping partner of second omitted row",
+      "ratio": null,
+      "raw": "2224",
+      "tex": "2224",
+      "word": "two thousand two hundred twenty-four"
+    },
+    "fail2": {
+      "auxiliary": false,
+      "key": "fail2",
+      "note": "Counterexample #2 parameter",
+      "ratio": null,
+      "raw": "81",
+      "tex": "81",
+      "word": "eighty-one"
+    },
+    "fail2_e1x": {
+      "auxiliary": false,
+      "key": "fail2_e1x",
+      "note": "Counterexample #2 first escape row",
+      "ratio": null,
+      "raw": "6521",
+      "tex": "6521",
+      "word": "six thousand five hundred twenty-one"
+    },
+    "fail2_e1y": {
+      "auxiliary": false,
+      "key": "fail2_e1y",
+      "note": "Counterexample #2 first escape col",
+      "ratio": null,
+      "raw": "6561",
+      "tex": "6561",
+      "word": "six thousand five hundred sixty-one"
+    },
+    "fail2_e2x": {
+      "auxiliary": false,
+      "key": "fail2_e2x",
+      "note": "Counterexample #2 second escape row",
+      "ratio": null,
+      "raw": "6527",
+      "tex": "6527",
+      "word": "six thousand five hundred twenty-seven"
+    },
+    "fail2_e2y": {
+      "auxiliary": false,
+      "key": "fail2_e2y",
+      "note": "Counterexample #2 second escape col",
+      "ratio": null,
+      "raw": "6562",
+      "tex": "6562",
+      "word": "six thousand five hundred sixty-two"
+    },
+    "fail2_in": {
+      "auxiliary": false,
+      "key": "fail2_in",
+      "note": "Counterexample #2 in-box count",
+      "ratio": null,
+      "raw": "6559",
+      "tex": "6559",
+      "word": "six thousand five hundred fifty-nine"
+    },
+    "fail2_n": {
+      "auxiliary": false,
+      "key": "fail2_n",
+      "note": "Counterexample #2 grid size a^2",
+      "ratio": null,
+      "raw": "6561",
+      "tex": "6561",
+      "word": "six thousand five hundred sixty-one"
+    },
+    "fail3": {
+      "auxiliary": false,
+      "key": "fail3",
+      "note": "Counterexample #3 parameter",
+      "ratio": null,
+      "raw": "89",
+      "tex": "89",
+      "word": "eighty-nine"
+    },
+    "fail3_e1x": {
+      "auxiliary": false,
+      "key": "fail3_e1x",
+      "note": "Counterexample #3 first escape row",
+      "ratio": null,
+      "raw": "7878",
+      "tex": "7878",
+      "word": "seven thousand eight hundred seventy-eight"
+    },
+    "fail3_e1y": {
+      "auxiliary": false,
+      "key": "fail3_e1y",
+      "note": "Counterexample #3 first escape col",
+      "ratio": null,
+      "raw": "7921",
+      "tex": "7921",
+      "word": "seven thousand nine hundred twenty-one"
+    },
+    "fail3_e2x": {
+      "auxiliary": false,
+      "key": "fail3_e2x",
+      "note": "Counterexample #3 second escape row",
+      "ratio": null,
+      "raw": "7913",
+      "tex": "7913",
+      "word": "seven thousand nine hundred thirteen"
+    },
+    "fail3_e2y": {
+      "auxiliary": false,
+      "key": "fail3_e2y",
+      "note": "Counterexample #3 second escape col",
+      "ratio": null,
+      "raw": "7957",
+      "tex": "7957",
+      "word": "seven thousand nine hundred fifty-seven"
+    },
+    "fail3_in": {
+      "auxiliary": false,
+      "key": "fail3_in",
+      "note": "Counterexample #3 in-box count",
+      "ratio": null,
+      "raw": "7919",
+      "tex": "7919",
+      "word": "seven thousand nine hundred nineteen"
+    },
+    "fail3_n": {
+      "auxiliary": false,
+      "key": "fail3_n",
+      "note": "Counterexample #3 grid size a^2",
+      "ratio": null,
+      "raw": "7921",
+      "tex": "7921",
+      "word": "seven thousand nine hundred twenty-one"
+    },
+    "fail4": {
+      "auxiliary": false,
+      "key": "fail4",
+      "note": "Counterexample #4 parameter",
+      "ratio": null,
+      "raw": "91",
+      "tex": "91",
+      "word": "ninety-one"
+    },
+    "fail4_e1x": {
+      "auxiliary": false,
+      "key": "fail4_e1x",
+      "note": "Counterexample #4 first escape row",
+      "ratio": null,
+      "raw": "8236",
+      "tex": "8236",
+      "word": "eight thousand two hundred thirty-six"
+    },
+    "fail4_e1y": {
+      "auxiliary": false,
+      "key": "fail4_e1y",
+      "note": "Counterexample #4 first escape col",
+      "ratio": null,
+      "raw": "8281",
+      "tex": "8281",
+      "word": "eight thousand two hundred eighty-one"
+    },
+    "fail4_e2x": {
+      "auxiliary": false,
+      "key": "fail4_e2x",
+      "note": "Counterexample #4 second escape row",
+      "ratio": null,
+      "raw": "8276",
+      "tex": "8276",
+      "word": "eight thousand two hundred seventy-six"
+    },
+    "fail4_e2y": {
+      "auxiliary": false,
+      "key": "fail4_e2y",
+      "note": "Counterexample #4 second escape col",
+      "ratio": null,
+      "raw": "8322",
+      "tex": "8322",
+      "word": "eight thousand three hundred twenty-two"
+    },
+    "fail4_in": {
+      "auxiliary": false,
+      "key": "fail4_in",
+      "note": "Counterexample #4 in-box count",
+      "ratio": null,
+      "raw": "8279",
+      "tex": "8279",
+      "word": "eight thousand two hundred seventy-nine"
+    },
+    "fail4_n": {
+      "auxiliary": false,
+      "key": "fail4_n",
+      "note": "Counterexample #4 grid size a^2",
+      "ratio": null,
+      "raw": "8281",
+      "tex": "8281",
+      "word": "eight thousand two hundred eighty-one"
+    },
+    "fail_count_100": {
+      "auxiliary": false,
+      "key": "fail_count_100",
+      "note": "Count of counterexamples found in scan",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "fixed_47": {
+      "auxiliary": false,
+      "key": "fixed_47",
+      "note": "Diagonal fixed points (r, r) counted in box",
+      "ratio": null,
+      "raw": "47",
+      "tex": "47",
+      "word": "forty-seven"
+    },
+    "fixed_mult_47": {
+      "auxiliary": false,
+      "key": "fixed_mult_47",
+      "note": "Diagonal step multiple from fixed-point blocker",
+      "ratio": null,
+      "raw": "46",
+      "tex": "46",
+      "word": "forty-six"
+    },
+    "lower_unocc_2187": {
+      "auxiliary": false,
+      "key": "lower_unocc_2187",
+      "note": "Lower unoccupied columns before first omitted row",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "lower_unocc_2203": {
+      "auxiliary": false,
+      "key": "lower_unocc_2203",
+      "note": "Lower unoccupied columns before second omitted row",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "max_diff_47": {
+      "auxiliary": false,
+      "key": "max_diff_47",
+      "note": "Maximum in-box coordinate difference y - x at a_min",
+      "ratio": null,
+      "raw": "26",
+      "tex": "26",
+      "word": "twenty-six"
+    },
+    "max_diff_47_x": {
+      "auxiliary": false,
+      "key": "max_diff_47_x",
+      "note": "Row attaining max in-box difference at a_min",
+      "ratio": null,
+      "raw": "2166",
+      "tex": "2166",
+      "word": "two thousand one hundred sixty-six"
+    },
+    "max_diff_47_y": {
+      "auxiliary": false,
+      "key": "max_diff_47_y",
+      "note": "Column attaining max in-box difference at a_min",
+      "ratio": null,
+      "raw": "2192",
+      "tex": "2192",
+      "word": "two thousand one hundred ninety-two"
+    },
+    "max_ok_below": {
+      "auxiliary": false,
+      "key": "max_ok_below",
+      "note": "Largest parameter below smallest counterexample",
+      "ratio": null,
+      "raw": "46",
+      "tex": "46",
+      "word": "forty-six"
+    },
+    "miss_gap": {
+      "auxiliary": false,
+      "key": "miss_gap",
+      "note": "Difference miss_r2 - miss_r1 between omitted coordinates",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "miss_r1": {
+      "auxiliary": false,
+      "key": "miss_r1",
+      "note": "First omitted row/column in [0, box_max]",
+      "ratio": null,
+      "raw": "2187",
+      "tex": "2187",
+      "word": "two thousand one hundred eighty-seven"
+    },
+    "miss_r1_mod": {
+      "auxiliary": false,
+      "key": "miss_r1_mod",
+      "note": "Residue miss_r1 mod a_min",
+      "ratio": null,
+      "raw": "25",
+      "tex": "25",
+      "word": "twenty-five"
+    },
+    "miss_r2": {
+      "auxiliary": false,
+      "key": "miss_r2",
+      "note": "Second omitted row/column in [0, box_max]",
+      "ratio": null,
+      "raw": "2203",
+      "tex": "2203",
+      "word": "two thousand two hundred three"
+    },
+    "miss_r2_mod": {
+      "auxiliary": false,
+      "key": "miss_r2_mod",
+      "note": "Residue miss_r2 mod a_min",
+      "ratio": null,
+      "raw": "41",
+      "tex": "41",
+      "word": "forty-one"
+    },
+    "obs_mult": {
+      "auxiliary": false,
+      "key": "obs_mult",
+      "note": "Diagonal step multiple blocking (miss_r1, miss_r2)",
+      "ratio": null,
+      "raw": "15",
+      "tex": "15",
+      "word": "fifteen"
+    },
+    "obs_shift": {
+      "auxiliary": false,
+      "key": "obs_shift",
+      "note": "Coordinate shift obs_mult * a_min",
+      "ratio": null,
+      "raw": "705",
+      "tex": "705",
+      "word": "seven hundred five"
+    },
+    "obs_x": {
+      "auxiliary": false,
+      "key": "obs_x",
+      "note": "First coordinate of cross-pair blocking P-position",
+      "ratio": null,
+      "raw": "1482",
+      "tex": "1482",
+      "word": "one thousand four hundred eighty-two"
+    },
+    "obs_y": {
+      "auxiliary": false,
+      "key": "obs_y",
+      "note": "Second coordinate of cross-pair blocking P-position",
+      "ratio": null,
+      "raw": "1498",
+      "tex": "1498",
+      "word": "one thousand four hundred ninety-eight"
+    },
+    "offdiag_pairs_47": {
+      "auxiliary": false,
+      "key": "offdiag_pairs_47",
+      "note": "Symmetric off-diagonal in-box pairs at a_min",
+      "ratio": null,
+      "raw": "1080",
+      "tex": "1080",
+      "word": "one thousand eighty"
+    },
+    "pow2_count_100": {
+      "auxiliary": false,
+      "key": "pow2_count_100",
+      "note": "Count of powers of two verified in scan",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "scan_max": {
+      "auxiliary": false,
+      "key": "scan_max",
+      "note": "input_param: upper limit of exact Python scan",
+      "ratio": null,
+      "raw": "100",
+      "tex": "100",
+      "word": "one hundred"
+    },
+    "unocc_2187_count": {
+      "auxiliary": false,
+      "key": "unocc_2187_count",
+      "note": "Unoccupied in-box columns before first omitted row",
+      "ratio": null,
+      "raw": "22",
+      "tex": "22",
+      "word": "twenty-two"
+    },
+    "unocc_2203_count": {
+      "auxiliary": false,
+      "key": "unocc_2203_count",
+      "note": "Unoccupied in-box columns before second omitted row",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    }
+  }
+}
