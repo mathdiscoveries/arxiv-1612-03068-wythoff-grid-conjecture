@@ -56,6 +56,16 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "Discrete Mathematics 309(11):3595-3608 (2009), doi:10.1016/j.disc.2007.12.089 (cited indirectly via arXiv:1612.03068v2; full text unread): background geometrical extensions of Wythoff's game cited for the (a, a) Wythoff variant."
+  - title: "A generalization of Wythoff's game"
+    authors:
+      - "A.S. Fraenkel"
+      - "I. Borosh"
+    id: "doi:10.1016/s0097-3165(73)80005-6"
+    type: paper
+    location: "https://doi.org/10.1016/s0097-3165(73)80005-6"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 
