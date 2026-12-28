@@ -227,7 +227,7 @@
     "box_n": {
       "auxiliary": false,
       "key": "box_n",
-      "note": "Square grid cardinality a_min^2 derived from scan",
+      "note": "Side length of the square at a_min (a_min^2)",
       "ratio": null,
       "raw": "2209",
       "tex": "2209",
@@ -236,7 +236,7 @@
     "d4_box_n": {
       "auxiliary": false,
       "key": "d4_box_n",
-      "note": "Grid size a^2 for deficit-4 witness",
+      "note": "Side length of the square at the deficit-4 witness (a^2)",
       "ratio": null,
       "raw": "88209",
       "tex": "88{,}209",
@@ -434,7 +434,7 @@
     "fail2_n": {
       "auxiliary": false,
       "key": "fail2_n",
-      "note": "Counterexample #2 grid size a^2",
+      "note": "Counterexample #2 square side length a^2",
       "ratio": null,
       "raw": "6561",
       "tex": "6561",
@@ -497,7 +497,7 @@
     "fail3_n": {
       "auxiliary": false,
       "key": "fail3_n",
-      "note": "Counterexample #3 grid size a^2",
+      "note": "Counterexample #3 square side length a^2",
       "ratio": null,
       "raw": "7921",
       "tex": "7921",
@@ -560,7 +560,7 @@
     "fail4_n": {
       "auxiliary": false,
       "key": "fail4_n",
-      "note": "Counterexample #4 grid size a^2",
+      "note": "Counterexample #4 square side length a^2",
       "ratio": null,
       "raw": "8281",
       "tex": "8281",

@@ -9,7 +9,13 @@ from ouropen_emit import Emitter
 
 
 def solve_involution(a: int, max_rows: int) -> list[int]:
-    """Compute unique cold partner y = pi_a(x) for 0 <= x < max_rows using exact integer arithmetic."""
+    """Return cold partners for rows 0 <= x < max_rows in the reported runs.
+
+    We use a^2 rows for 1 <= a <= 100 and a = 297, a^2 + 4 rows for
+    1 <= a <= 8, and a^2 + 25 rows for a = 47. The fixed mask offset
+    requires every recorded difference y - x to be at least -(2*a + 64).
+    Longer runs can violate this bound and cause a negative shift.
+    """
     limit = max_rows + 4 * a + 64
     partner = [-1] * limit
     offset = 2 * a + 64
@@ -257,13 +263,13 @@ def main() -> None:
     # Emit ONLY derived values or explicitly tagged input parameters
     e.emit('a_min', a_min, note='Smallest counterexample parameter derived from scan')
     e.emit('a_d4', a_d4, note='input_param: explicit parameter verified for deficit D_a = 4')
-    e.emit('d4_box_n', d4_box_n, note='Grid size a^2 for deficit-4 witness')
+    e.emit('d4_box_n', d4_box_n, note='Side length of the square at the deficit-4 witness (a^2)')
     e.emit('d4_in_box', d4_in_box, note='Exact in-box ordered P-position count for deficit-4 witness')
     e.emit('d4_deficit', d4_deficit, note='Exact grid deficit at deficit-4 witness')
     for idx, (ex, ey) in enumerate(esc_297, start=1):
         e.emit(f'd4_e{idx}x', ex, note=f'Deficit-4 witness escape #{idx} row')
         e.emit(f'd4_e{idx}y', ey, note=f'Deficit-4 witness escape #{idx} col')
-    e.emit('box_n', box_n, note='Square grid cardinality a_min^2 derived from scan')
+    e.emit('box_n', box_n, note='Side length of the square at a_min (a_min^2)')
     e.emit('box_max', box_max, note='Maximum in-box coordinate a_min^2 - 1')
     e.emit('box_count', box_count, note='Exact ordered P-position count in [0, box_max]^2')
     e.emit('box_deficit', box_deficit, note='Exact grid deficit box_n - box_count')
@@ -300,7 +306,7 @@ def main() -> None:
 
     for idx, (fa, fn, fin, _fd, fesc) in enumerate(fails[1:], start=2):
         e.emit(f'fail{idx}', fa, note=f'Counterexample #{idx} parameter')
-        e.emit(f'fail{idx}_n', fn, note=f'Counterexample #{idx} grid size a^2')
+        e.emit(f'fail{idx}_n', fn, note=f'Counterexample #{idx} square side length a^2')
         e.emit(f'fail{idx}_in', fin, note=f'Counterexample #{idx} in-box count')
         e.emit(f'fail{idx}_e1x', fesc[0][0], note=f'Counterexample #{idx} first escape row')
         e.emit(f'fail{idx}_e1y', fesc[0][1], note=f'Counterexample #{idx} first escape col')
