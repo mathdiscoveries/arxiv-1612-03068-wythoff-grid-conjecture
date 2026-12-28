@@ -42,6 +42,11 @@
       "identifier": "10.1016/j.disc.2007.12.089",
       "relation": "references",
       "scheme": "doi"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/s0097-3165(73)80005-6",
+      "relation": "references",
+      "resource_type": "publication-article"
     }
   ]
 }

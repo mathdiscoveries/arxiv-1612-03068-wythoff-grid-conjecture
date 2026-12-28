@@ -19,9 +19,9 @@ sources:
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25366054"
-    type: original-proof
+    type: paper
     location: "https://doi.org/10.5281/zenodo.25366054"
-    relationship: other
+    relationship: formalizes
     author_endorsement: participated
     note: "Archive record for this standalone Lean 4 (v4.35.0, import Std only, zero Mathlib dependency) formalization refuting the General Grid Conjecture of arXiv:1612.03068v2 at a = 47 across 5 compared theorems, with standard axioms only, zero sorry in Solution.lean and the library modules outside Challenge.lean, and zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1612-03068-wythoff-grid-conjecture."
   - title: "Generalized Algorithm for Wythoff's Game with Basis Vector (2^b, 2^b)"
@@ -35,7 +35,7 @@ sources:
     location: "https://arxiv.org/abs/1612.03068v2"
     relationship: background
     author_endorsement: n/a
-    note: "Primary source arXiv:1612.03068v2 (submitted 2016-12-09, revised 2017-02-15; Zbl arXiv:1612.03068; source TeX and PDF read directly): Definition 3.1 defines the (a, a) Wythoff game, Section 3.2 treats power-of-two parameters a = 2^b (unaffected by this refutation), and Section 4 bullet 2 poses the open Grid Conjecture refuted here at a = 47."
+    note: "Primary source arXiv:1612.03068v2 (submitted 2016-12-09, revised 2017-02-15; Zbl arXiv:1612.03068; source TeX and PDF read directly): Definition 3.1 defines the (a, a) Wythoff game, Section 3.2 proposes a cyclic construction for a = 2^b, and Section 4 bullet 2 poses the Grid Conjecture refuted here at a = 47. The proof uses no part of the proposed construction."
   - title: "Self-similarity of P-positions of (2n+1)-dimensional Wythoff's game"
     authors:
       - "Yanxi Li"
@@ -80,13 +80,13 @@ automation:
     - method: agent
       framework: "AI systems operated by the author"
       models: []
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "cloud VM"
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "The formalized theorems treat the parameter a = 47 (47^2 = 2209), which suffices to refute the universal Grid Conjecture (for all a > 0). Wythoff.grid_exact is existential over a duplicate-free list of length 2207, while Wythoff.occupied_columns, Wythoff.occupied_rows, and Wythoff.escape_pairs state the missing axes (2187, 2203) and escaping pairs ((2187, 2209), (2203, 2224)) directly. Minimality across a = 1..46, additional counterexamples, and the power-of-two algorithm of Section 3.2 are outside the formalized Lean claims. All 5 of 5 compared theorems (5 of 5 main results, 5 of 5 abstract claims) and all 3 of 3 specification definitions are exact in Lean 4 with zero external hypotheses and zero unformalized ledger claims (Wythoff/fidelity.json)."

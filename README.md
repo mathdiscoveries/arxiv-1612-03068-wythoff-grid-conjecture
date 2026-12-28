@@ -24,7 +24,7 @@ All 5 compared theorems are proved in `Solution.lean` and the `Wythoff` library 
 
 ## Package Layout
 
-- `Challenge.lean` — standalone specification (`Wythoff.Cold`, `Wythoff.Inside`, `Wythoff.GridConjecture`, and the 5 compared theorem statements, byte-identical to the archived standalone source `GridExact.lean`; holds the 5 intentional Comparator `sorry` placeholders).
+- `Challenge.lean` — standalone specification (`Wythoff.Cold`, `Wythoff.Inside`, `Wythoff.GridConjecture`, and the 5 compared theorem statements listed in `comparator.json`; holds the 5 intentional Comparator `sorry` placeholders).
 - `Solution.lean` — re-exports `Wythoff` matching `Challenge.lean` for comparison via `comparator.json`.
 - `comparator.json` — Palomar comparator configuration (`5` compared theorems, permitted axioms `[propext, Classical.choice, Quot.sound]`).
 - `Wythoff.lean` — root library barrel (`Wythoff.Defs` and `Wythoff.Proof`).
@@ -52,9 +52,9 @@ lake env lean Wythoff/Verify.lean
 
 ## Prior Work and Antecedents
 
-- **Shubham Aggarwal, Jared Geller, Shuvom Sadhuka, and Max Yu** (2016), *"Generalized Algorithm for Wythoff's Game with Basis Vector (2^b, 2^b)"* (`https://arxiv.org/abs/1612.03068v2`) — Primary source arXiv:1612.03068v2 (submitted 2016-12-09, revised 2017-02-15; Zbl arXiv:1612.03068; source TeX and PDF read directly): Definition 3.1 defines the (a, a) Wythoff game, Section 3.2 treats power-of-two parameters a = 2^b (unaffected by this refutation), and Section 4 bullet 2 poses the open Grid Conjecture refuted here at a = 47.
+- **Shubham Aggarwal, Jared Geller, Shuvom Sadhuka, and Max Yu** (2016), *"Generalized Algorithm for Wythoff's Game with Basis Vector (2^b, 2^b)"* (`https://arxiv.org/abs/1612.03068v2`) — Primary source arXiv:1612.03068v2 (submitted 2016-12-09, revised 2017-02-15; Zbl arXiv:1612.03068; source TeX and PDF read directly): Definition 3.1 defines the (a, a) Wythoff game, Section 3.2 proposes a cyclic construction for a = 2^b, and Section 4 bullet 2 poses the Grid Conjecture refuted here at a = 47. The proof uses no part of the proposed construction.
 - **Yanxi Li and Wen Wu** (2021), *"Self-similarity of P-positions of (2n+1)-dimensional Wythoff's game"* (`https://doi.org/10.1142/S0218348X21500614`) — Fractals 29(3):2150061 (2021), arXiv:2008.03503v2 (source TeX read directly): settles Section 4 bullet 1 of arXiv:1612.03068v2 (the 3D Sierpinski Sponge Conjecture) and does not study or resolve bullet 2 (the Grid Conjecture).
 - **Eric Duchene and Sylvain Gravier** (2009), *"Geometrical extensions of Wythoff's game"* (`https://doi.org/10.1016/j.disc.2007.12.089`) — Discrete Mathematics 309(11):3595-3608 (2009), doi:10.1016/j.disc.2007.12.089 (cited indirectly via arXiv:1612.03068v2; full text unread): background geometrical extensions of Wythoff's game cited for the (a, a) Wythoff variant.
-
-Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.
 - A.S. Fraenkel, I. Borosh, "A generalization of Wythoff's game" ([doi:10.1016/s0097-3165(73)80005-6](https://doi.org/10.1016/s0097-3165(73)80005-6)).
+
+Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after the audit, with its Lean code unchanged, also carries its digest at the audit.
