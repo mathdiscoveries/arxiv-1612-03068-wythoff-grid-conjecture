@@ -1,7 +1,8 @@
 {
   "status": "PASS",
   "verify_file": "Wythoff/Verify.lean",
-  "print_axioms_statements": 19,
+  "declarations_verified": 19,
+  "axioms_stdout_sha256": "4bd9da0536fb414d0eb4e952482e2c15d0d4b79ad1e024ee50792bf964894eac",
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -46,263 +47,6 @@
     },
     "errors": []
   },
-  "target": "Wythoff",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "Wythoff/Sanity.lean",
-  "source_files": 5,
-  "sources_sha256": "0406e79d8340144313f42783c93cf4cb0365b4e25a51c6b340c3b0c0b04765d7",
-  "per_file_sha256": {
-    "Wythoff.lean": "456eb9e205ba91f267572992f19a3758bc9abc4db69f2d3bf0c1bc77c7dca7fc",
-    "Wythoff/Defs.lean": "f8ad7b9f6ea7d40615685a491b1e1d0e270f516184ab64909ee09a1ca947fc80",
-    "Wythoff/Proof.lean": "edd9054b94fd963e062616e6054abb86215d94cfc08b5143a523afe3013b9612",
-    "Wythoff/Sanity.lean": "c84c206ade154b4982535d2c7354abbd8c4aa5a7c7f2b5d3583e9476e129dbd2",
-    "Wythoff/Verify.lean": "0e1e5b621eef903717adc8ceaddfc2b5d4c7f094b69268edde9f38ed0c20ac93"
-  },
-  "inputs_sha256": {
-    "Wythoff/Verify.lean": "0e1e5b621eef903717adc8ceaddfc2b5d4c7f094b69268edde9f38ed0c20ac93",
-    "Wythoff.lean": "456eb9e205ba91f267572992f19a3758bc9abc4db69f2d3bf0c1bc77c7dca7fc",
-    "Wythoff/Defs.lean": "f8ad7b9f6ea7d40615685a491b1e1d0e270f516184ab64909ee09a1ca947fc80",
-    "Wythoff/Proof.lean": "edd9054b94fd963e062616e6054abb86215d94cfc08b5143a523afe3013b9612",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "19c0bfb91aad16cce98e6a3d10d056c7af259f8a0aff33ed204577650958b4fe"
-  },
-  "per_file_code_signatures": {
-    "Wythoff.lean": {
-      "code_sha256": "3da348f390916d55f88c857fd640c76a919c29f4981bf1caf558756ba203397a",
-      "code_lines": 3,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Wythoff/Defs.lean": {
-      "code_sha256": "86312179e46d6eca11483e49e46ac0a02fe23a20a9ab172084e5de996750a845",
-      "code_lines": 16,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          4,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Wythoff/Proof.lean": {
-      "code_sha256": "e5225f7642956989bdb96ed9283bba34d2dc9823f6f1e29d83d80eb9158a2723",
-      "code_lines": 281,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          51,
-          false,
-          "decl_doc"
-        ],
-        [
-          185,
-          false,
-          "decl_doc"
-        ],
-        [
-          194,
-          false,
-          "decl_doc"
-        ],
-        [
-          242,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Wythoff/Sanity.lean": {
-      "code_sha256": "bfcd6897d6198abf90c96f13a50fcfe4e82082f4c727a25a70a06cb2bac40e23",
-      "code_lines": 82,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          23,
-          false,
-          "decl_doc"
-        ],
-        [
-          27,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ],
-        [
-          40,
-          false,
-          "decl_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ],
-        [
-          46,
-          false,
-          "decl_doc"
-        ],
-        [
-          48,
-          false,
-          "decl_doc"
-        ],
-        [
-          50,
-          false,
-          "decl_doc"
-        ],
-        [
-          52,
-          false,
-          "decl_doc"
-        ],
-        [
-          54,
-          false,
-          "decl_doc"
-        ],
-        [
-          56,
-          false,
-          "decl_doc"
-        ],
-        [
-          60,
-          false,
-          "decl_doc"
-        ],
-        [
-          62,
-          false,
-          "decl_doc"
-        ],
-        [
-          79,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Wythoff/Verify.lean": {
-      "code_sha256": "ea4ad9d521fe698a6871fd2b6626eb52a447c2cfe885d00562be71b92cd35401",
-      "code_lines": 21,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "19c0bfb91aad16cce98e6a3d10d056c7af259f8a0aff33ed204577650958b4fe",
-    "lakefile.toml": "28347d48f8b8f47df406d1caef8f55c5ffa230567afc6a12d33dd500fd5637ca"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "Wythoff.Sanity.not_cold_2_1_0",
-      "Wythoff.Sanity.not_inside_2_2_2",
-      "Wythoff.Sanity.not_cold_47_2187_0",
-      "Wythoff.Sanity.not_cold_1_1_1",
-      "Wythoff.Sanity.inside_47_0_0",
-      "Wythoff.Sanity.not_cold_2_0_1",
-      "Wythoff.Sanity.cold_2_1_1",
-      "Wythoff.Sanity.not_cold_2_2_2",
-      "Wythoff.Sanity.cold_47_0_0",
-      "Wythoff.Sanity.not_inside_47_row_2187",
-      "Wythoff.Sanity.occupied_axes_binder_inhabited",
-      "Wythoff.Sanity.inside_1_exact_card",
-      "Wythoff.Sanity.inside_2_0_0",
-      "Wythoff.Sanity.cold_1_0_0",
-      "Wythoff.Sanity.inside_2_1_1",
-      "Wythoff.Sanity.cold_47_escape_first",
-      "Wythoff.Sanity.not_grid_conjecture_check",
-      "Wythoff.Sanity.cold_2_0_0",
-      "Wythoff.Sanity.not_inside_47_escape"
-    ],
-    "nonvacuous_witnesses": 0,
-    "positive_tests": 9,
-    "negative_tests": 8,
-    "errors": []
-  },
-  "declarations_verified": 19,
-  "axioms_stdout_sha256": "4bd9da0536fb414d0eb4e952482e2c15d0d4b79ad1e024ee50792bf964894eac",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -349,9 +93,10 @@
       "Wythoff.step (Wythoff.Proof)"
     ],
     "custom_definition_count": 19,
-    "spec_comparator_checked": 9,
+    "spec_comparator_checked": 12,
     "spec_comparator_theorems_checked": 5,
-    "spec_comparator_definitions_checked": 4,
+    "spec_comparator_definitions_checked": 7,
+    "spec_helpers_compared": [],
     "spec_mismatches": []
   },
   "kernel_fidelity": {
@@ -694,5 +439,260 @@
         "Wythoff.Sanity.not_inside_47_row_2187"
       ]
     }
+  },
+  "target": "Wythoff",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "Wythoff/Sanity.lean",
+  "source_files": 5,
+  "sources_sha256": "0406e79d8340144313f42783c93cf4cb0365b4e25a51c6b340c3b0c0b04765d7",
+  "per_file_sha256": {
+    "Wythoff.lean": "456eb9e205ba91f267572992f19a3758bc9abc4db69f2d3bf0c1bc77c7dca7fc",
+    "Wythoff/Defs.lean": "f8ad7b9f6ea7d40615685a491b1e1d0e270f516184ab64909ee09a1ca947fc80",
+    "Wythoff/Proof.lean": "edd9054b94fd963e062616e6054abb86215d94cfc08b5143a523afe3013b9612",
+    "Wythoff/Sanity.lean": "c84c206ade154b4982535d2c7354abbd8c4aa5a7c7f2b5d3583e9476e129dbd2",
+    "Wythoff/Verify.lean": "0e1e5b621eef903717adc8ceaddfc2b5d4c7f094b69268edde9f38ed0c20ac93"
+  },
+  "inputs_sha256": {
+    "Wythoff/Verify.lean": "0e1e5b621eef903717adc8ceaddfc2b5d4c7f094b69268edde9f38ed0c20ac93",
+    "Wythoff.lean": "456eb9e205ba91f267572992f19a3758bc9abc4db69f2d3bf0c1bc77c7dca7fc",
+    "Wythoff/Defs.lean": "f8ad7b9f6ea7d40615685a491b1e1d0e270f516184ab64909ee09a1ca947fc80",
+    "Wythoff/Proof.lean": "edd9054b94fd963e062616e6054abb86215d94cfc08b5143a523afe3013b9612",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "19c0bfb91aad16cce98e6a3d10d056c7af259f8a0aff33ed204577650958b4fe"
+  },
+  "per_file_code_signatures": {
+    "Wythoff.lean": {
+      "code_sha256": "3da348f390916d55f88c857fd640c76a919c29f4981bf1caf558756ba203397a",
+      "code_lines": 3,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Wythoff/Defs.lean": {
+      "code_sha256": "86312179e46d6eca11483e49e46ac0a02fe23a20a9ab172084e5de996750a845",
+      "code_lines": 16,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Wythoff/Proof.lean": {
+      "code_sha256": "e5225f7642956989bdb96ed9283bba34d2dc9823f6f1e29d83d80eb9158a2723",
+      "code_lines": 281,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          185,
+          false,
+          "decl_doc"
+        ],
+        [
+          194,
+          false,
+          "decl_doc"
+        ],
+        [
+          242,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Wythoff/Sanity.lean": {
+      "code_sha256": "bfcd6897d6198abf90c96f13a50fcfe4e82082f4c727a25a70a06cb2bac40e23",
+      "code_lines": 82,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Wythoff/Verify.lean": {
+      "code_sha256": "ea4ad9d521fe698a6871fd2b6626eb52a447c2cfe885d00562be71b92cd35401",
+      "code_lines": 21,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "19c0bfb91aad16cce98e6a3d10d056c7af259f8a0aff33ed204577650958b4fe",
+    "lakefile.toml": "28347d48f8b8f47df406d1caef8f55c5ffa230567afc6a12d33dd500fd5637ca"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "Wythoff.Sanity.not_cold_2_1_0",
+      "Wythoff.Sanity.not_inside_2_2_2",
+      "Wythoff.Sanity.not_cold_47_2187_0",
+      "Wythoff.Sanity.not_cold_1_1_1",
+      "Wythoff.Sanity.inside_47_0_0",
+      "Wythoff.Sanity.not_cold_2_0_1",
+      "Wythoff.Sanity.cold_2_1_1",
+      "Wythoff.Sanity.not_cold_2_2_2",
+      "Wythoff.Sanity.cold_47_0_0",
+      "Wythoff.Sanity.not_inside_47_row_2187",
+      "Wythoff.Sanity.occupied_axes_binder_inhabited",
+      "Wythoff.Sanity.inside_1_exact_card",
+      "Wythoff.Sanity.inside_2_0_0",
+      "Wythoff.Sanity.cold_1_0_0",
+      "Wythoff.Sanity.inside_2_1_1",
+      "Wythoff.Sanity.cold_47_escape_first",
+      "Wythoff.Sanity.not_grid_conjecture_check",
+      "Wythoff.Sanity.cold_2_0_0",
+      "Wythoff.Sanity.not_inside_47_escape"
+    ],
+    "nonvacuous_witnesses": 0,
+    "positive_tests": 9,
+    "negative_tests": 8,
+    "errors": []
   }
 }

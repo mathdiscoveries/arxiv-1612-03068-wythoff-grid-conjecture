@@ -23,7 +23,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.25366054"
     relationship: formalizes
     author_endorsement: participated
-    note: "Archive record for this standalone Lean 4 (v4.35.0, import Std only, zero Mathlib dependency) formalization refuting the General Grid Conjecture of arXiv:1612.03068v2 at a = 47 across 5 compared theorems, with standard axioms only, zero sorry in Solution.lean and the library modules outside Challenge.lean, and zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1612-03068-wythoff-grid-conjecture."
+    note: "Wythoff.grid_false formalizes the companion paper’s refutation of the General Grid Conjecture of arXiv:1612.03068v2 using a = 47. For this parameter, Wythoff.grid_exact formalizes the count of exactly 2207 ordered cold positions in [0, 2209)^2. Wythoff.occupied_columns and Wythoff.occupied_rows identify 2187 and 2203 as the only missing indices on each axis of that square. Wythoff.escape_pairs establishes that (2187, 2209) and (2203, 2224) are cold on the unrestricted board. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1612-03068-wythoff-grid-conjecture."
   - title: "Generalized Algorithm for Wythoff's Game with Basis Vector (2^b, 2^b)"
     authors:
       - "Shubham Aggarwal"
@@ -70,7 +70,7 @@ sources:
 related_formalizations: []
 
 status:
-  scope: "Refutes the General Grid Conjecture (arXiv:1612.03068v2, Section 4, bullet 2) at a = 47 in standalone pure-kernel Lean 4 (v4.35.0, import Std only, zero Mathlib dependency): 5 of 5 compared theorems (Wythoff.grid_false, Wythoff.grid_exact, Wythoff.occupied_columns, Wythoff.occupied_rows, Wythoff.escape_pairs) in Challenge.lean / Solution.lean / comparator.json, plus 19 explicitly listed public theorems audited via #print axioms in Wythoff/Verify.lean. Zero sorry in Solution.lean and the library modules outside Challenge.lean (Challenge.lean intentionally holds Palomar Comparator sorry placeholders), zero native_decide, and standard axioms [propext, Classical.choice, Quot.sound] only. Minimality across a = 1..46, additional counterexamples (a = 81, 89, 91), and the Section 3.2 power-of-two algorithm lie outside the formalized Lean claims."
+  scope: "Refutes the General Grid Conjecture (arXiv:1612.03068v2, Section 4, bullet 2) at a = 47 in standalone pure-kernel Lean 4 (v4.35.0, import Std only, zero Mathlib dependency): 5 of 5 compared theorems (Wythoff.grid_false, Wythoff.grid_exact, Wythoff.occupied_columns, Wythoff.occupied_rows, Wythoff.escape_pairs) in Challenge.lean / Solution.lean / comparator.json, all five included among the 19 explicitly listed public theorems audited via #print axioms in Wythoff/Verify.lean. Zero sorry in Solution.lean and the library modules outside Challenge.lean (Challenge.lean intentionally holds Palomar Comparator sorry placeholders), zero native_decide, and standard axioms [propext, Classical.choice, Quot.sound] only. Minimality across a = 1..46, additional counterexamples (a = 81, 89, 91), and the Section 3.2 power-of-two algorithm lie outside the formalized Lean claims."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
